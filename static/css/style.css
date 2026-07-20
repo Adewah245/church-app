@@ -1,0 +1,14 @@
+body {
+    background-color: skyblue;
+    text-align: center;
+}
+nav {
+    border-color: crimson;
+    border: 0cqmin;
+    padding-block: 5;
+
+}
+h1 {
+    color: goldenrod;
+    text-wrap: 40px;
+}

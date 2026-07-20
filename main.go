@@ -1,18 +1,15 @@
 package main
 
 import (
+	"church-app/routes"
 	"log"
 	"net/http"
 )
 
 func main() {
-	http.HandleFunc("/", homePage)
-	http.HandleFunc("/about", aboutPage)
-	http.HandleFunc("/contact", contactPage)
-	http.HandleFunc("/ministries", ministriesPage)
-	log.Println("Server Activated.......")
-	err := http.ListenAndServe(":8080", nil)
-	if err != nil {
-		log.Fatal(err)
+	routes.RegisterRoutes()
+	log.Println("Server Activated At: http//localhost:8080")
+	if err := http.ListenAndServe(":8080", nil); err != nil {
+		log.Println(err)
 	}
 }
